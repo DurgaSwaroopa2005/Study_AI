@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /upload
+Disallow: /summary
+Disallow: /flashcards
+Disallow: /quiz
+Disallow: /schedule
+Disallow: /analytics
+Disallow: /profile
